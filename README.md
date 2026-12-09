@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0033-search-in-rotated-sorted-array) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0027-remove-element) |
@@ -134,6 +136,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0015-3sum) |
 | [0912-sort-an-array](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sohel808035/Leetcode_Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Heap (Priority Queue)

@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -94,6 +95,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0013-roman-to-integer) |
 | [0219-contains-duplicate-ii](https://github.com/Sohel808035/Leetcode_Solution/tree/master/0219-contains-duplicate-ii) |
